@@ -1,0 +1,26 @@
+{
+    "id": "7592DA6E",
+    "path": "C:/Users/chouk/Downloads/classifying_satellite_imagery_in_R-master/projet1/tests/testthat/test-evapotranspiration.R",
+    "project_path": "tests/testthat/test-evapotranspiration.R",
+    "type": "r_source",
+    "hash": "4184250184",
+    "contents": "",
+    "dirty": false,
+    "created": 1779533930741.0,
+    "source_on_save": false,
+    "relative_order": 7,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "3,0",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779534256,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779534256936,
+    "read_only": false,
+    "read_only_alternatives": []
+}

@@ -1,0 +1,26 @@
+{
+    "id": "C9C9A832",
+    "path": "C:/Users/chouk/Downloads/classifying_satellite_imagery_in_R-master/projet1/R/ndvi.R",
+    "project_path": "R/ndvi.R",
+    "type": "r_source",
+    "hash": "671232977",
+    "contents": "",
+    "dirty": false,
+    "created": 1779531561007.0,
+    "source_on_save": false,
+    "relative_order": 5,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "60,0",
+        "scrollLine": "44"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779531737,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779531737103,
+    "read_only": false,
+    "read_only_alternatives": []
+}
